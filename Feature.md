@@ -72,7 +72,12 @@
 
 > ![아카콘 차단](https://user-images.githubusercontent.com/1362809/90137919-3f597a80-ddb1-11ea-8ed7-e4451263ac0a.gif)
 
-이용자, 키워드, 아카콘을 차단할 수 있습니다.
+이용자, 키워드, 아카콘을 차단할 수 있습니다.  
+
+정규표현식으로 구현되었으며 응용 시 적은 키워드로 다양한 대상을 차단하는 것이 가능합니다.
+
+* [위키피디아 정규표현식](https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B7%9C_%ED%91%9C%ED%98%84%EC%8B%9D)
+* [Mozilla Dev Net 문서](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D)
 
 ### 단축키로 빠른 이동
 #### 게시판에서
