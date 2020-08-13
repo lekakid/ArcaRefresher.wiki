@@ -5,12 +5,12 @@
 
 ## 설치법
 1. 각자의 브라우저에 맞는 Greasemonkey 계열 확장 프로그램을 설치합니다.
-  * Chromium : [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag)
+  * Chromium : [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
     - [Chrome](https://www.google.com/intl/ko/chrome/)
     - [Naver Whale](https://whale.naver.com/ko/)
     - [Edge](https://www.microsoft.com/ko-kr/edge)
     - [Kiwi Browser(모바일)](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser&hl=ko)
-  * Firefox : [Violentmonkey](https://addons.mozilla.org/ko/firefox/addon/violentmonkey/), [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
+  * Firefox : [Violentmonkey](https://addons.mozilla.org/ko/firefox/addon/violentmonkey/)
 
 > ![image](https://user-images.githubusercontent.com/1362809/90128645-285f5c00-dda2-11ea-9fce-79e4a5545af0.png)  
 2. 대시보드 열기를 누릅니다.
