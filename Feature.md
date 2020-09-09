@@ -17,9 +17,14 @@
 채널 상단의 공지사항 접기 버튼을 눌러 접어둘 수 있습니다.
 
 ### 특정 카테고리 게시물 미리보기 차단
-> ![미리보기 숨기기](https://user-images.githubusercontent.com/1362809/90132313-868f3d80-dda8-11ea-815a-71a75fa7fa18.gif)
+![image](https://user-images.githubusercontent.com/1362809/92578262-95ddaa00-f2c6-11ea-97ad-b1e3a58ab21c.png)
 
 지정한 카테고리의 미리보기가 뜨지 않도록 할 수 있습니다.
+
+### 카테고리 색상 지정
+>![image](https://user-images.githubusercontent.com/1362809/92577915-28ca1480-f2c6-11ea-8da2-82132cbb3b1f.png)
+
+지정한 카테고리의 배경색을 변경 할 수 있습니다.
 
 ## 게시물 조회 시
 ### 게시물 및 댓글 작성자 프로필 아바타 숨김
@@ -38,6 +43,11 @@
 > ![image](https://user-images.githubusercontent.com/1362809/90135302-7168dd80-ddad-11ea-9157-820d703692fa.png)
 
 게시물에 첨부된 동영상, 이미지 관련 우클릭 메뉴를 지원합니다.
+
+### 비추천 방지
+> ![image](https://user-images.githubusercontent.com/1362809/92578375-b9a0f000-f2c6-11ea-855b-2e4370c78fc6.png)
+
+비추천을 실수로 누르는 일이 없게 확인창을 추가합니다.
 
 ### 댓글 *수정됨 표시 숨기기
 > ![image](https://user-images.githubusercontent.com/1362809/90135534-c3a9fe80-ddad-11ea-8b7d-c424a0e1de3c.png)
@@ -75,14 +85,14 @@
 
 사이트 헤더를 항상 화면 최상단에 고정 시켜줍니다.
 
-### 차단 기능
+### 뮤트 기능
 > ![차단](https://user-images.githubusercontent.com/1362809/90137429-91e66700-ddb0-11ea-8209-89e19348c917.gif)
 
 > ![아카콘 차단](https://user-images.githubusercontent.com/1362809/90137919-3f597a80-ddb1-11ea-8ed7-e4451263ac0a.gif)
 
-이용자, 키워드, 아카콘을 차단할 수 있습니다.  
+이용자, 키워드, 카테고리, 아카콘을 뮤트할 수 있습니다.  
 
-정규표현식으로 구현되었으며 응용 시 적은 키워드로 다양한 대상을 차단하는 것이 가능합니다.
+정규표현식으로 구현되었으며 응용 시 적은 키워드로 다양한 대상을 뮤트하는 것이 가능합니다.
 
 * [위키피디아 정규표현식](https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B7%9C_%ED%91%9C%ED%98%84%EC%8B%9D)
 * [Mozilla Dev Net 문서](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D)
