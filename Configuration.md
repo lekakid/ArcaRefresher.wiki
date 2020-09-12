@@ -32,3 +32,4 @@
 |useAutoRemoverTest|Bool|true|자동 삭제 테스트 사용 유무|
 |autoRemoveUser|Array(String, ...)|[]|삭제할 키워드 목록|
 |autoRemoveKeyword|Array(String, ...)|[]|삭제할 사용자 목록|
+|category|JSON(Channel_Slug_String: {Category_Name: { color, previewFilter_Bool, blockArticle_Bool }, ...}, ...)|{}|채널별 카테고리 설정|
