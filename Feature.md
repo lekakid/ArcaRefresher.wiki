@@ -32,10 +32,10 @@
 
 게시물이나 댓글 작성자 옆에 나오는 프로필 아바타를 숨길 수 있습니다.
 
-### 본문 이미지 숨기기
-> ![본문 이미지 숨기기](https://user-images.githubusercontent.com/1362809/90134076-8e9cac80-ddab-11ea-9483-fe7f35889013.gif)
+### 본문 이미지 사이즈 변경
+> ![리사이징](https://user-images.githubusercontent.com/1362809/95009296-e0e7a480-065b-11eb-95ac-eda0fa9d0b75.gif)
 
-게시물 내 본문 이미지를 숨길 수 있습니다.
+게시물 내 본문 이미지, 동영상 크기를 조절할 수 있습니다.
 
 ### 미디어 컨텐츠 우클릭 메뉴
 > ![image](https://user-images.githubusercontent.com/1362809/90134562-5184ea00-ddac-11ea-98a8-8627ee36a894.png)
@@ -80,6 +80,11 @@
 클립보드에 복사한 이미지를 즉시 업로드할 수 있습니다.
 
 ## 기타
+### 알림 아이콘 색상 변경
+> ![image](https://user-images.githubusercontent.com/1362809/95008856-59e4fd00-0658-11eb-8609-a706b637748c.png)
+
+알림 아이콘의 색상을 변경할 수 있습니다.
+
 ### 상단 헤더 고정
 > ![고정 헤더](https://user-images.githubusercontent.com/1362809/90136617-6911a200-ddaf-11ea-8bd3-0b05a84233b2.gif)
 
