@@ -4,7 +4,7 @@
 아카 리프레셔는 [아카라이브](https://arca.live/)에서 사용할 수 있는 [Violentmonkey](https://violentmonkey.github.io/get-it/) 유저 스크립트입니다.
 
 ## 지원 브라우저 및 환경
-1. 각자의 브라우저에 맞는 monkey 계열 확장 프로그램을 설치합니다.
+각자의 브라우저에 맞는 monkey 계열 확장 프로그램을 설치합니다.
   * Chromium : [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
     - [Chrome](https://www.google.com/intl/ko/chrome/)
     - [Naver Whale](https://whale.naver.com/ko/)
