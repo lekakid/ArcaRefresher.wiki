@@ -4,4 +4,3 @@
   * [게시물 조회 시](./Feature#게시물-조회-시)
   * [게시물 작성 시](./Feature#게시물-작성-시)
   * [기타](./Feature#기타)
-* [설정](./Configuration)
