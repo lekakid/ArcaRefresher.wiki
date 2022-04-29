@@ -1,7 +1,7 @@
 # 아카 리프레셔
 
 ## 개요
-아카 리프레셔는 [아카라이브](https://arca.live/)에서 사용할 수 있는 [Violentmonkey](https://violentmonkey.github.io/get-it/) 유저 스크립트입니다.
+아카 리프레셔는 [아카라이브](https://arca.live/)에서 사용할 수 있는 유저 스크립트입니다.
 
 ## 지원 브라우저 및 환경
 브라우저 확장 프로그램에 스크립트를 추가하는 형태로 설치합니다.
