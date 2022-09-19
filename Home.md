@@ -17,7 +17,7 @@
     - [AdGuard Window](https://adguard.com/ko/welcome.html)
 
 ※ 위 목록에 없는 환경이더라도 Greasemonkey 계열 확장 프로그램이 존재한다면 사용 가능  
-※ 테스트 환경은 크로미움 브라우저와 파이어폭스으로 이외 환경은 오류가 발생해도 확인이 어려움을 양해바랍니다.
+※ 크로미움, 파이어폭스를 테스트 환경으로 사용 중이며 이외의 경우 오류가 발생해도 확인이 어려움
 
 ## 설치법
 1. [배포 중인 최신 스크립트의 링크](https://github.com/lekakid/ArcaRefresher/releases/latest/download/ArcaRefresher.user.js)를 클릭하여 설치를 진행합니다.
