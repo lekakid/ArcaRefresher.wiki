@@ -13,7 +13,8 @@
   * Firefox v102 이상: [Violentmonkey](https://addons.mozilla.org/ko/firefox/addon/violentmonkey/), [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
     - [Firefox](https://www.mozilla.org/ko/firefox/new/) [#파이어폭스 설정](./Firefox)
     - [Firefox Mobile](https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=ko&gl=US) [#설치법](https://arca.live/b/namurefresher/19069703?p=1)
-  * [AdGuard Window](https://adguard.com/ko/welcome.html)
+  * 이외 Greasemonkey 계열 확장 프로그램을 지원하지 않는 브라우저
+    - [AdGuard Window](https://adguard.com/ko/welcome.html)
 
 ※ 위 목록에 없는 환경이더라도 Greasemonkey 계열 확장 프로그램이 존재한다면 사용 가능  
 ※ 테스트 환경은 크로미움 브라우저와 파이어폭스으로 이외 환경은 오류가 발생해도 확인이 어려움을 양해바랍니다.
