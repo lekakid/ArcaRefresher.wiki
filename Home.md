@@ -5,12 +5,12 @@
 
 ## 지원 브라우저 및 환경
 브라우저 확장 프로그램에 스크립트를 추가하는 형태로 설치합니다.
-  * Chromium : [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
+  * Chromium v55 이상: [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
     - [Chrome](https://www.google.com/intl/ko/chrome/)
     - [Naver Whale](https://whale.naver.com/ko/)
     - [Edge](https://www.microsoft.com/ko-kr/edge)
     - [Kiwi Browser](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser&hl=ko&gl=US)
-  * Firefox : [Violentmonkey](https://addons.mozilla.org/ko/firefox/addon/violentmonkey/), [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
+  * Firefox v102 이상: [Violentmonkey](https://addons.mozilla.org/ko/firefox/addon/violentmonkey/), [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
     - [Firefox](https://www.mozilla.org/ko/firefox/new/) [#파이어폭스 설정](./Firefox)
     - [Firefox Mobile](https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=ko&gl=US) [#설치법](https://arca.live/b/namurefresher/19069703?p=1)
   * [AdGuard Window](https://adguard.com/ko/welcome.html)
