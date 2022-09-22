@@ -39,29 +39,57 @@ npm install
 
 
 
-프로젝트 디버그 준비
+프로젝트 디버그
 ---
 1. 아래의 명령어를 입력해 디버그 코드를 생성합니다.
 ```sh
 npm run dev
 ```
 
-2. /dist/ArcaRefresher.debug.user.js 파일을 확장 프로그램에 추가하여 사용합니다.  
+2. 생성된 /dist/ArcaRefresher.debug.user.js 파일을 확장 프로그램에 추가하여 사용합니다.  
 ![image](https://user-images.githubusercontent.com/1362809/191445750-ec6d515b-12bd-48e2-b230-48de40a02cba.png)
 
 
 ### 브라우저 디버그 환경 관련
-지금은 Violentmonkey, Tampermonkey는 구조상 이 디버그 스크립트를 바로 사용할 수 없습니다.  
-대안 [확장 프로그램](https://chrome.google.com/webstore/detail/orangemonkey/ekmeppjgajofkpiofbebgcbohbmfldaf)을 첨부하였으니 참고바랍니다.
+Violentmonkey는 구조상 이 디버그 스크립트를 바로 사용할 수 없습니다.  
+Tampermonkey 환경에서 테스트바랍니다.
+둘 다 동작하지 않을 경우 [대안 확장 프로그램](https://chrome.google.com/webstore/detail/orangemonkey/ekmeppjgajofkpiofbebgcbohbmfldaf)을 첨부하였으니 참고바랍니다.
 
+
+### 빌드 파일과 무슨 차이가 있는가?
+빌드 파일과 달리 디버그 기능이 포함된 원본에 가까운 코드로 번들링이 진행됩니다.
+콘솔창에서 디버그 메세지가 뜰 경우 오류 추적이 용이합니다.
 
 
 프로젝트 빌드
 ---
-작성 중...
+1. 아래의 명령어를 입력합니다.
+```sh
+npm run build
+```
+
+2. 생성된 /dist/ArcaRefresher.user.js 파일을 확장프로그램에 추가하여 사용합니다.  
+![image](https://user-images.githubusercontent.com/1362809/191660939-2f1cbfb0-f1db-4325-a6e7-4dc7c6b7bdbd.png)
 
 
 
 프로젝트 폴더 구조
+---
+### src
+![image](https://user-images.githubusercontent.com/1362809/191680617-c909da32-23e5-4544-9fbc-b76ffc6e5df0.png)
+
+- component: feature, menu 이하 여러곳에서 공통으로 사용되는 컴포넌트 모음
+- core: 리프레셔 구현에 필요한 핵심 파일 모음
+- feature: 리프레셔 각종 기능 모듈 모음
+- func: 다양한 곳에서 활용되는 함수 모음
+- menu: 기능 모듈이 제공하는 설정이나 메뉴 등을 구현
+- util: 기능 모듈에서 공통적으로 사용하는 훅 등의 구현에 사용되는 모듈 모음
+
+index.jsx를 기준으로 번들링을 시작합니다.  
+App.jsx 부터 본격적인 리액트 컴포넌트 구조로 들어갑니다.
+
+
+
+컴포넌트 렌더링 구조
 ---
 작성 중...
