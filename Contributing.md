@@ -46,12 +46,13 @@ const defaultConfigState = {
 };
 ```
 
-2. 하단의 createSlice.reducers에 이 설정값을 조작하고 저장하는 리듀서를 추가합니다.
+2. 하단의 createSlice({ reducers })에 이 설정값을 조작하고 저장하는 리듀서를 추가합니다.
 ```js
 export const slice = createSlice({
   name: Info.ID,
   initialState,
   reducers: {
+    // 아래와 같이 추가합니다.
     setNewConfig(state, action) {
       state.config.myNewConfig = action.payload;
       setValue(Info.ID, state.config);
@@ -90,7 +91,7 @@ const View = React.forwardRef((_props, ref) => {
       <Typography variant="subtitle1">{Info.name}</Typography>
       <Paper>
         <List>
-          <ListItem onClick={handleClick}>
+          <ListItem button onClick={handleClick}>
             <ListItemText primary="이것을 클릭하면 state.myNewConfig 값이 bye가 됩니다" />
           </ListItem>
         </List>
