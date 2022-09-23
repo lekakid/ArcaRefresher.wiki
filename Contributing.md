@@ -92,7 +92,7 @@ const View = React.forwardRef((_props, ref) => {
       <Paper>
         <List>
           <ListItem button onClick={handleClick}>
-            <ListItemText primary="이것을 클릭하면 state.myNewConfig 값이 bye가 됩니다" />
+            <ListItemText primary="이것을 클릭하면 state.myNewConfig 값이 bye!가 됩니다" />
           </ListItem>
         </List>
       </Paper>
