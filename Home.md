@@ -4,7 +4,7 @@
 아카 리프레셔는 [아카라이브](https://arca.live/)에서 사용할 수 있는 유저 스크립트입니다.
 
 ## 지원 브라우저 및 환경
-브라우저 확장 프로그램에 스크립트를 추가하는 형태로 설치합니다.
+각 브라우저에 맞는 확장 프로그램을 설치해야 합니다.
   * Chromium v55 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
     - [Chrome](https://www.google.com/intl/ko/chrome/)
     - [Naver Whale](https://whale.naver.com/ko/)
