@@ -1,4 +1,4 @@
-기여를 처음 시작하시는 분은 [개발 환경 문서](./Dev-Environment)를 참고바랍니다.
+기여하기에 앞서 가급적이면 [개발 환경](./Dev-Environment)을 준수해주시기 바랍니다.
 
 
 프로젝트 폴더 구조
@@ -12,9 +12,6 @@
 - menu: 기능 모듈이 제공하는 설정이나 메뉴 등을 구현
 - util: 기능 모듈에서 공통적으로 사용하는 훅 등의 구현에 사용되는 모듈 모음
 
-index.jsx를 기준으로 번들링을 시작합니다.  
-App.jsx 부터 본격적인 리액트 컴포넌트 구조로 들어갑니다.
-
 
 
 컴포넌트 렌더링 구조
@@ -27,81 +24,84 @@ App.jsx 부터 본격적인 리액트 컴포넌트 구조로 들어갑니다.
 
 
 
-새로운 기능 추가
+기능 폴더의 구조
 ---
-기존 기능을 개선하거나 수정하는 작업이 아닌 완전히 새로운 기능을 추가한다면 다음의 절차를 따릅니다.
+![image](https://user-images.githubusercontent.com/1362809/224220092-1d982136-de84-40c9-b1cd-875880615f03.png)
+```bash
+_Template
+|-- ArticleMenu.jsx
+|-- ConfigMenu
+|   |-- View.jsx
+|   `-- index.jsx
+|-- ContextMenu.jsx
+|-- Feature.jsx
+|-- FeatureInfo.jsx
+`-- slice.jsx
+```
+~Menu로 끝나는 컴포넌트들은 2개 이상의 파일로 구성할 필요가 있다면 폴더로 묶고 index.jsx를 작성합니다.  
+Feature.jsx에 주요 기능을 작성합니다.
 
-### 기능 구현
-1. feature/_Template 폴더를 복사하여 원하는 기능의 이름으로 변경합니다.  
-![image](https://user-images.githubusercontent.com/1362809/191894992-a64b7752-738e-4805-bac1-b4fe79b66d36.png)
 
-2. Feature.jsx 에서 원하는 기능을 구현합니다.  
-파일의 이름은 변경하지 않아도 상관없지만 함수의 이름은 반드시 변경합니다.
+설정 데이터의 관리
+---
+> 💡 redux slice의 기본적인 작성법은 [Redux Toolkit 문서](https://redux.js.org/tutorials/fundamentals/part-8-modern-redux#using-createslice)를 참고바랍니다.
 
-### 설정 추가
-1. slice.jsx 에서 defaultConfigState에 원하는 설정 기본값을 추가합니다.
+slice.jsx의 defaultStorage 오브젝트가 저장되는 설정의 기본값입니다.
 ```js
-const defaultConfigState = {
+const defaultStorage = {
   myNewConfig: 'hello!',
 };
 ```
 
-2. 하단의 createSlice({ reducers })에 이 설정값을 조작하고 저장하는 리듀서를 추가합니다.
+initialState에서 사용자가 저장한 설정값을 불러와 병합합니다.  
+그 후 Redux 관리 하에 제어됩니다.
+```js
+const initialState = {
+  storage: getValue(Info.ID, defaultStorage),
+  // 이 아래에 인터페이스 제어용 state 추가
+  show: true,
+};
+```
+
+각 slice들의 storage에 변화가 있을 때마다 monkey 저장소에 저장합니다.
+```js
+// core/store.jsx
+let prevState = store.getState();
+
+store.subscribe(() => {
+  const currentState = store.getState();
+
+  Object.entries(currentState)
+    .filter(([, value]) => !!value.storage)
+    .forEach(([key, value]) => {
+      if (prevState[key].storage !== value.storage)
+        setValue(key, value.storage);
+    });
+
+  prevState = currentState;
+});
+```
+
+
+리듀서 작성 시 storage를 제어하는 경우 리듀서의 이름을 $로 시작해야합니다.
 ```js
 export const slice = createSlice({
   name: Info.ID,
   initialState,
   reducers: {
     // 아래와 같이 추가합니다.
-    setNewConfig(state, action) {
-      state.config.myNewConfig = action.payload;
-      setValue(Info.ID, state.config);
+    toggleShow(state) {
+      state.show = !state.show;
+    },
+    // storage를 제어하는 리듀서는 탭간 동기화 구분을 위해 이름을 $로 시작해야합니다!!
+    $setMyNewConfig(state, action) {
+      state.storage.myNewConfig = action.payload;
     },
   },
 });
 ```
 
-3. slice.actions를 내보내는 코드에 추가한 리듀서와 동일한 이름을 작성합니다.  
-이 때, 실제로 내보내는 것은 액션 오브젝트를 반환하는 함수이며 자세한 사항은 [Redux 문서](https://redux.js.org/tutorials/fundamentals/part-3-state-actions-reducers#designing-actions)를 참고바랍니다.
-```js
-export const { setNewConfig } = slice.actions;
-```
 
-4. ConfigMenu/View 에서 내보낸 액션을 사용한 적절한 조작 메뉴 컴포넌트를 작성합니다.  
-
-
-```js
-import { setNewConfig } from '../slice';
-
-const View = React.forwardRef((_props, ref) => {
-  const {
-    config: { myNewConfig },
-  } = useSelector((state) => state[Info.ID]);
-  const dispatch = useDispatch();
-
-  const handleClick = useCallback(
-    () => {
-      dispatch(myNewConfig('bye!'));
-    },
-    [dispatch],
-  );
-
-  return (
-    <Box ref={ref}>
-      <Typography variant="subtitle1">{Info.name}</Typography>
-      <Paper>
-        <List>
-          <ListItem button onClick={handleClick}>
-            <ListItemText primary="이것을 클릭하면 state.myNewConfig 값이 bye!가 됩니다" />
-          </ListItem>
-        </List>
-      </Paper>
-    </Box>
-  );
-});
-```
-
-
-오른쪽 클릭 메뉴 구현
+오른쪽 클릭 메뉴 구현 구조
 ---
 작성 중...
