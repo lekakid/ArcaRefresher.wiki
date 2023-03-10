@@ -1,12 +1,10 @@
-사용 애플리케이션
+권장 개발 환경
 ---
  - [VSCode](https://code.visualstudio.com/)
- - [Git](https://git-scm.com/downloads)
- - [SourceTree](https://www.sourcetreeapp.com/): Git을 GUI 환경에서 사용할 수 있습니다.
- - [Node.js v12.18.3](https://nodejs.org/download/release/v12.18.3/node-v12.18.3-x64.msi): 프로젝트 코드를 빌드하는데 사용됩니다.
+ - [Node.js v16.19.1](https://nodejs.org/download/release/v16.19.1/node-v16.19.1-x64.msi)
 
 ![image](https://user-images.githubusercontent.com/1362809/191440285-4c237ed0-102a-4293-b732-455bdd4b7b32.png)  
-VSCode가 아니어도 상관은 없지만, 프로젝트 내에 환경설정을 공유해두었기 때문에 사용을 추천드립니다.  
+다른 개발 환경에서는 미리 세팅해둔 사항이 정상 동작하지 않을 수 있으니 VSCode 사용을 적극 권장합니다.  
 Extensions 메뉴에서 @recommended를 입력해 확인하실 수 있습니다.
 
 라이브러리
@@ -23,19 +21,17 @@ React에 대해서 잘 모르시는 분은 [공식 자습서](https://ko.reactjs
 
 프로젝트 사전 준비
 ---
-1. 프로젝트는 아래의 Git 명령어를 통해서 로컬에 저장하실 수 있습니다.
+1. 프로젝트를 로컬에 저장합니다.
 ```sh
 cd [저장 프로젝트 경로]
 git clone https://github.com/lekakid/ArcaRefresher.git
 ```
 
-2. VSCode에서 폴더를 선택하여 프로젝트를 열어서 사용합니다.  
-이 프로젝트에는 별도의 프로젝트 파일이 존재하지 않습니다.
-
-3. 아래의 명령어를 입력하여 프로젝트에 사용하는 노드 모듈을 설치합니다.
+2. 패키지를 설치합니다.
 ```sh
 npm install
 ```
+> 현재 패키지 중 peerDeps 문제가 있는 관계로 'npm install --legacy-peer-deps'를 사용바랍니다.
 
 
 
@@ -46,19 +42,11 @@ npm install
 npm run dev
 ```
 
-2. 생성된 /dist/ArcaRefresher.debug.user.js 파일을 확장 프로그램에 추가하여 사용합니다.  
-![image](https://user-images.githubusercontent.com/1362809/191445750-ec6d515b-12bd-48e2-b230-48de40a02cba.png)
+2. 생성된 /dist/ArcaRefresher.proxy.user.js 파일을 확장 프로그램에 추가합니다.  
+![image](https://user-images.githubusercontent.com/1362809/224226171-69a5adb8-35ff-43c2-938b-a74856db82ee.png)
 
 
-### 브라우저 디버그 환경 관련
-Violentmonkey는 구조상 이 디버그 스크립트를 바로 사용할 수 없습니다.  
-Tampermonkey 환경에서 테스트바랍니다.
-둘 다 동작하지 않을 경우 [대안 확장 프로그램](https://chrome.google.com/webstore/detail/orangemonkey/ekmeppjgajofkpiofbebgcbohbmfldaf)을 첨부하였으니 참고바랍니다.
-
-
-### 빌드 파일과 무슨 차이가 있는가?
-빌드 파일과 달리 디버그 기능이 포함된 원본에 가까운 코드로 번들링이 진행됩니다.
-콘솔창에서 디버그 메세지가 뜰 경우 오류 추적이 용이합니다.
+3. 간단한 코드 수정 후 새로고침을 해서 수정사항이 반영되는지 확인 후 디버그 작업을 하면 됩니다.
 
 
 프로젝트 빌드
