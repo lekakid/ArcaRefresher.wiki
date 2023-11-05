@@ -19,7 +19,6 @@
 ![image](https://user-images.githubusercontent.com/1362809/224220092-1d982136-de84-40c9-b1cd-875880615f03.png)
 ```bash
 GroupName
-|
 |-- FeatureName1
 |   |-- ArticleMenu.jsx
 |   |-- ConfigMenu
