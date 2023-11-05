@@ -79,3 +79,48 @@ export const slice = createSlice({
   },
 });
 ```
+
+설정 데이터의 업데이트
+---
+
+```JS
+const defaultStorage = {
+  version: 1,
+  contextRange: 'articleItem',
+  variant: 'badge',
+  memo: {},
+};
+
+function formatUpdater(storage, defaultValue) {
+  // version 0 => 1
+  const version = storage?.version || 0;
+
+  switch (version) {
+    case 0: {
+      const memo = Object.fromEntries(
+        Object.entries(storage.memo).map(([key, msg]) => [key, { msg }]),
+      );
+      const data = getValue('UserColor');
+      if (data) {
+        Object.entries(data.color).forEach(([key, color]) => {
+          (memo[key] ??= {}).color = color;
+        });
+        deleteValue('UserColor');
+      }
+
+      const updateStorage = { ...storage };
+      updateStorage.memo = memo;
+      updateStorage.version = 1;
+      return updateStorage;
+    }
+    default:
+      console.warn('지원하지 않는 버전 데이터입니다.', storage);
+      return defaultValue;
+  }
+}
+
+const initialState = {
+  storage: getValue(Info.ID, defaultStorage, formatUpdater),
+};
+```
+`getValue`의 3번째 인자로 `formatUpdater`함수를 받을 수 있습니다. 저장 데이터 내에 `version` 값을 지정하고 이 값에 따라 데이터를 필요에 따라 변환할 수 있습니다. 변환 전 데이터는 내부 저장소에 `{FeatureName}_v{version}` 백업데이터로 남습니다.
