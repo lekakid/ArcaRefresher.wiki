@@ -1,7 +1,7 @@
 권장 개발 환경
 ---
  - [VSCode](https://code.visualstudio.com/)
- - [Node.js v16.19.1](https://nodejs.org/download/release/v16.19.1/node-v16.19.1-x64.msi)
+ - [Node.js v16](https://nodejs.org/download/release/v16.20.2/)
 
 ![image](https://user-images.githubusercontent.com/1362809/191440285-4c237ed0-102a-4293-b732-455bdd4b7b32.png)  
 다른 개발 환경에서는 미리 세팅해둔 사항이 정상 동작하지 않을 수 있으니 VSCode 사용을 적극 권장합니다.  
