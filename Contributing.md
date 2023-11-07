@@ -1,4 +1,4 @@
-[개발 환경](./Dev-Environment)을 준수해주시기 바랍니다.
+[개발 환경](./Dev-Environment)을 준수바랍니다.
 
 
 프로젝트 폴더 구조
