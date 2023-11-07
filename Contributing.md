@@ -34,9 +34,11 @@
 |   |-- ...
 ```
 
-> 🚫 `/ArticleMenu`, `/ConfigMenu`, `/ContextMenu`, `/Feature`, `/slice.jsx` 의 이름을 바꿔선 안됩니다.
-
 각 기능 컴포넌트와 메뉴 구현 컴포넌트는 `feature/index.jsx`와 `menu/index.jsx`에서 Webpack context 기능을 통해 자동으로 포함됩니다.
+
+### 주의사항
+- `/ArticleMenu`, `/ConfigMenu`, `/ContextMenu`, `/Feature`, `/slice.jsx` 의 이름을 바꿔선 안됩니다.
+- Group이 서로 다른 기능이더라도 이름이 같아선 안됩니다.
 
 
 설정 데이터의 관리
