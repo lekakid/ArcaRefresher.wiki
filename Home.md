@@ -5,7 +5,7 @@
 
 ## 지원 브라우저
 각 브라우저에 맞는 확장 프로그램을 설치해야 합니다.
-  * Chromium v55 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
+  * Chromium v93 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
   * Firefox v102 이상: [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
     - [파이어폭스 설정](./Firefox)
     - [파이어폭스 모바일에서 설치법](https://arca.live/b/namurefresher/19069703?p=1)
