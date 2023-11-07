@@ -31,12 +31,24 @@ git clone https://github.com/lekakid/ArcaRefresher.git
 ```sh
 npm install
 ```
-> 현재 패키지 중 peerDeps 문제가 있는 관계로 'npm install --legacy-peer-deps'를 사용바랍니다.
 
 
-
-프로젝트 디버그
+프로젝트 디버그 (Tampermonkey)
 ---
+
+0. 확장 프로그램의 외부 스크립트 업데이트 주기를 항상으로 설정합니다.
+> 💡 이미 설정했다면 이 과정을 생략해도 좋습니다.
+
+> Tampermonkey 의 설정에서 모드를 상급자로 수정합니다.  
+> 
+> ![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/90504e46-002d-4082-80df-32137c1b4b4c)  
+>  
+>  
+> 외부 코드의 업데이트 주기를 '항상'으로 설정합니다.  
+> 
+> ![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/d7b47609-922e-4101-8b85-540f12ba1a63)  
+
+
 1. 아래의 명령어를 입력해 디버그 코드를 생성합니다.
 ```sh
 npm run dev
@@ -46,7 +58,7 @@ npm run dev
 ![image](https://user-images.githubusercontent.com/1362809/224226171-69a5adb8-35ff-43c2-938b-a74856db82ee.png)
 
 
-3. 간단한 코드 수정 후 새로고침을 해서 수정사항이 반영되는지 확인 후 디버그 작업을 하면 됩니다.
+3. 코드 수정 후 새로고침(2,3회 필요)을 해서 수정사항이 반영되는지 확인합니다.
 
 
 프로젝트 빌드
