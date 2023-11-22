@@ -11,8 +11,7 @@
     - [파이어폭스 모바일에서 설치법](https://arca.live/b/namurefresher/19069703?p=1)
   * 기타: [AdGuard Windows & Mobile](https://adguard.com/ko/welcome.html)
 
-※ 위 목록에 없는 환경이더라도 Greasemonkey 계열 확장 프로그램이 존재한다면 사용 가능  
-※ 크로미움, 파이어폭스를 테스트 환경으로 사용 중이며 이외의 경우 오류가 발생해도 확인이 어려움
+※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장되지 않음  
 
 ## 설치법
 [배포 중인 최신 스크립트의 링크](https://github.com/lekakid/ArcaRefresher/releases/latest/download/ArcaRefresher.user.js)를 새 탭으로 열어 설치를 진행합니다.
