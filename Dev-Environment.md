@@ -11,7 +11,7 @@ Extensions 메뉴에서 @recommended를 입력해 확인하실 수 있습니다.
 ---
 ### React
 본 프로젝트는 React 라이브러리를 기반으로 만들어졌습니다.  
-React에 대해서 잘 모르시는 분은 [공식 자습서](https://ko.reactjs.org/tutorial/tutorial.html)를 참고바랍니다.
+React에 대해서 잘 모르시는 분은 [공식 문서](https://18.react.dev/)를 참고바랍니다.
 
 ### Material UI
 주요 컴포넌트 구현에 라이브러리인 MUI v5를 사용합니다.  
