@@ -1,7 +1,7 @@
 권장 개발 환경
 ---
  - [VSCode](https://code.visualstudio.com/)
- - [Node.js v16](https://nodejs.org/download/release/v16.20.2/)
+ - [Node.js v18](https://nodejs.org/download/release/v18.20.8/)
 
 ![image](https://user-images.githubusercontent.com/1362809/191440285-4c237ed0-102a-4293-b732-455bdd4b7b32.png)  
 다른 개발 환경에서는 미리 세팅해둔 사항이 정상 동작하지 않을 수 있으니 VSCode 사용을 적극 권장합니다.  
@@ -14,8 +14,8 @@ Extensions 메뉴에서 @recommended를 입력해 확인하실 수 있습니다.
 React에 대해서 잘 모르시는 분은 [공식 자습서](https://ko.reactjs.org/tutorial/tutorial.html)를 참고바랍니다.
 
 ### Material UI
-주요 컴포넌트 구현에 라이브러리인 MUI v4를 사용합니다.  
-이에 대한 문서는 [이곳](https://v4.mui.com/getting-started/usage/)을 참고바랍니다.
+주요 컴포넌트 구현에 라이브러리인 MUI v5를 사용합니다.  
+이에 대한 문서는 [이곳](https://v5.mui.com/material-ui/getting-started/)을 참고바랍니다.
 
 
 
