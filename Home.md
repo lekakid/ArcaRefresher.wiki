@@ -8,7 +8,6 @@
   * Chromium v93 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
   * Firefox v102 이상: [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
     - [파이어폭스 설정](./Firefox)
-    - [파이어폭스 모바일에서 설치법](https://arca.live/b/namurefresher/19069703?p=1)
   * 기타: [AdGuard Windows & Mobile](https://adguard.com/ko/welcome.html)
 
 ※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장되지 않음  
