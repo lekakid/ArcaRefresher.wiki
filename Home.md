@@ -19,8 +19,8 @@
 [배포 중인 최신 스크립트의 링크](https://github.com/lekakid/ArcaRefresher/releases/latest/download/ArcaRefresher.user.js)를 새 탭으로 열어 설치를 진행합니다.  
 ![image](https://user-images.githubusercontent.com/1362809/224249432-a3c02509-506f-445d-90cf-ff780bf0d448.png)
 
-[아카라이브](https://arca.live/b/breaking) 아무 채널에 접속하여 상단에 설정 버튼이 뜨는지 확인합니다.  
-![image](https://user-images.githubusercontent.com/1362809/166081206-1c7d3e1d-5f84-4cd4-9cae-54ce2c4af267.png)
+[아카라이브](https://arca.live/b/breaking) 아무 채널에 접속하여 상단에 리프레셔 설정 버튼이 뜨는지 확인합니다.  
+![image](https://github.com/user-attachments/assets/ab9e7809-e770-4ffd-9972-247d2a9f7838)
 
 ## AdGuard
 [배포 중인 최신 스크립트의 링크](https://github.com/lekakid/ArcaRefresher/releases/latest/download/ArcaRefresher.user.js)를 열어 AdGuard로 실행합니다.  
@@ -29,5 +29,5 @@
 설치를 누릅니다.  
 ![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/95d38c22-d066-49bf-a5b6-3cc56eee77c1)
 
-[아카라이브](https://arca.live/b/breaking) 아무 채널에 접속하여 상단에 설정 버튼이 뜨는지 확인합니다.  
-![image](https://user-images.githubusercontent.com/1362809/166081206-1c7d3e1d-5f84-4cd4-9cae-54ce2c4af267.png)
+[아카라이브](https://arca.live/b/breaking) 아무 채널에 접속하여 상단에 리프레셔 설정 버튼이 뜨는지 확인합니다.  
+![image](https://github.com/user-attachments/assets/ab9e7809-e770-4ffd-9972-247d2a9f7838)
