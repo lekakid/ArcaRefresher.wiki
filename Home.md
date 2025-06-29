@@ -13,8 +13,11 @@
 ※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장되지 않음  
 
 ## Tampermonkey
-브라우저의 확장 프로그램 설정을 열고 개발자 모드를 체크합니다.  
-![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/a26900c0-bb6d-4984-a511-50f6aac3f07e)
+Tampermonkey의 확장 프로그램 관리 메뉴에 진입합니다.  
+![image](https://github.com/user-attachments/assets/32cdd871-3ba6-4292-bbea-e9810fba9d45)
+
+사용자 스크립트 허용에 체크합니다.  
+![image](https://github.com/user-attachments/assets/5c277507-2c77-43b2-a644-ed87e5b5fccd)
 
 [배포 중인 최신 스크립트의 링크](https://github.com/lekakid/ArcaRefresher/releases/latest/download/ArcaRefresher.user.js)를 새 탭으로 열어 설치를 진행합니다.  
 ![image](https://user-images.githubusercontent.com/1362809/224249432-a3c02509-506f-445d-90cf-ff780bf0d448.png)
