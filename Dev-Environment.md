@@ -1,29 +1,29 @@
 권장 개발 환경
 ---
  - [VSCode](https://code.visualstudio.com/)
- - [Node.js v18](https://nodejs.org/download/release/v18.20.8/)
+ - [Node.js v22](https://nodejs.org/ko/download/archive/v22.23.3)
 
 ![image](https://user-images.githubusercontent.com/1362809/191440285-4c237ed0-102a-4293-b732-455bdd4b7b32.png)  
-다른 개발 환경에서는 미리 세팅해둔 사항이 정상 동작하지 않을 수 있으니 VSCode 사용을 적극 권장합니다.  
+다른 개발 환경에서는 미리 세팅해둔 사항이 정상 동작하지 않을 수 있으니 VSCode 사용을 권장합니다.  
 Extensions 메뉴에서 @recommended를 입력해 확인하실 수 있습니다.
 
 주요 패키지
 ---
-### React
-본 프로젝트는 React 라이브러리를 기반으로 만들어졌습니다.  
-React에 대해서 잘 모르시는 분은 [공식 문서](https://18.react.dev/)를 참고바랍니다.
+### [React](https://18.react.dev/)
+UI 구성은 React 라이브러리를 기반으로 만들어졌습니다.  
 
-### Material UI
-주요 컴포넌트 구현에 라이브러리인 MUI v5를 사용합니다.  
-이에 대한 문서는 [이곳](https://v5.mui.com/material-ui/getting-started/)을 참고바랍니다.
+### [Material UI](https://mui.com/material-ui/getting-started/)
+주요 컴포넌트 구현에 MUI v9를 사용합니다. 
+
+### [Redux](https://redux.js.org/introduction/getting-started)
+monkey 계열 확장 프로그램 저장소 기능과 Redux를 연동하여 데이터를 관리하고 있습니다.  
 
 
 
-프로젝트 사전 준비
+프로젝트 다운로드
 ---
 1. 프로젝트를 로컬에 저장합니다.
 ```sh
-cd [저장 프로젝트 경로]
 git clone https://github.com/lekakid/ArcaRefresher.git
 ```
 
@@ -36,29 +36,17 @@ npm install
 프로젝트 디버그 (Tampermonkey)
 ---
 
-0. 확장 프로그램의 외부 스크립트 업데이트 주기를 항상으로 설정합니다.
-> 💡 이미 설정했다면 이 과정을 생략해도 좋습니다.
-
-> Tampermonkey 의 설정에서 모드를 상급자로 수정합니다.  
-> 
-> ![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/90504e46-002d-4082-80df-32137c1b4b4c)  
->  
->  
-> 외부 코드의 업데이트 주기를 '항상'으로 설정합니다.  
-> 
-> ![image](https://github.com/lekakid/ArcaRefresher/assets/1362809/d7b47609-922e-4101-8b85-540f12ba1a63)  
-
-
-1. 아래의 명령어를 입력해 디버그 코드를 생성합니다.
+1. 아래의 명령어를 입력해 개발 서버를 실행합니다.
 ```sh
 npm run dev
 ```
 
-2. 생성된 /dist/ArcaRefresher.proxy.user.js 파일을 확장 프로그램에 추가합니다.  
-![image](https://user-images.githubusercontent.com/1362809/224226171-69a5adb8-35ff-43c2-938b-a74856db82ee.png)
+2. [자동으로 열린 창](http://localhost:3000/)에서 설치를 허용합니다.
+<img width="624" height="404" alt="image" src="https://github.com/user-attachments/assets/c03d3fe8-b55a-4a39-849c-cebbcde148e0" />
 
 
-3. 코드 수정 후 새로고침(2,3회 필요)을 해서 수정사항이 반영되는지 확인합니다.
+
+3. 코드 수정 후 저장 해 수정사항이 반영되는지 확인합니다.
 
 
 프로젝트 빌드
