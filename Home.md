@@ -5,8 +5,8 @@
 
 ## 지원 브라우저
 각 브라우저에 맞는 확장 프로그램을 설치해야 합니다.
-  * Chromium v93 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
-  * Firefox v102 이상: [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
+  * Chromium v117 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
+  * Firefox v127 이상: [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
     - [파이어폭스 설정](./Firefox)
   * 기타: [AdGuard Windows & Mobile](https://adguard.com/ko/welcome.html)
 
