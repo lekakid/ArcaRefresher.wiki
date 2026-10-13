@@ -4,13 +4,12 @@
 아카 리프레셔는 [아카라이브](https://arca.live/)에서 사용할 수 있는 유저 스크립트입니다.
 
 ## 지원 브라우저
-각 브라우저에 맞는 확장 프로그램을 설치해야 합니다.
-  * Chromium v117 이상: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
-  * Firefox v127 이상: [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
-    - [파이어폭스 설정](./Firefox)
-  * 기타: [AdGuard Windows & Mobile](https://adguard.com/ko/welcome.html)
+스크립트를 실행할 수 있는 Userscript 엔진이 필요합니다.
+  * VPN 기반 (모든 브라우저 호환): [AdGuard Windows & Mobile](https://adguard.com/ko/welcome.html)
+  * Chromium 브라우저 (v117 이상): [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ko)
+  * Firefox 브라우저 (v127 이상): [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
 
-※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장되지 않음  
+※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장하지 않음  
 
 ## Tampermonkey
 Tampermonkey의 확장 프로그램 관리 메뉴에 진입합니다.  
