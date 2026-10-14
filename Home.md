@@ -10,6 +10,7 @@
   * Firefox 브라우저 (v127 이상): [Tampermonkey](https://addons.mozilla.org/ko/firefox/addon/tampermonkey/)
 
 ※ Tampermonkey, AdGuard 이외의 환경의 실행은 보장하지 않음  
+※ AdGuard 환경이 스크립트 실행 속도가 가장 빠릅니다
 
 ## Tampermonkey
 Tampermonkey의 확장 프로그램 관리 메뉴에 진입합니다.  
